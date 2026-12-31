@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """
 poepydroid.py - El lienzo ejecutable de 'Réquiem por un bit'
-Autor: Aimar Rollán-González
+Autor conceptual y haiku: Aimar Rollán-González
+Asistencia en código: IA generativa (LLM) bajo dirección humana (Human in the loop)
+Repo: https://github.com/Aimarus22/Poepydroid
+Licencia: CC BY-NC-ND 4.0 (ver LICENSE)
+Aviso: Obra de arte conceptual ofrecida "tal cual" (as-is), sin garantías técnicas.
 """
 
 import numpy as np
