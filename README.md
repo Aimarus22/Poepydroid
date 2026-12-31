@@ -1,6 +1,6 @@
 # Réquiem por un bit: El canto del horizonte epistémico en 5 neuronas pydroidianas
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25845357)](https://doi.org/10.5281/zenodo.25845357)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25845357.svg)](https://doi.org/10.5281/zenodo.25845357)
 
 * **Autor:** Aimar Rollán-González
 * **ORCID:** https://orcid.org/0009-0005-2969-1006
